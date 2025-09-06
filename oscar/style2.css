@@ -1,0 +1,35 @@
+.slider {
+    position: relative;
+    width: 80%;
+    margin:auto;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #000;
+
+}
+.slides img {
+    min-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+.btn{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #0000;
+    color: aliceblue;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 10px;
+    border-radius: 50px;
+}
+.btn:hover {
+    background-color: aqua;
+}
+.prev {
+    left: 10px;
+}
+.next {
+    right: 10px;
+}
